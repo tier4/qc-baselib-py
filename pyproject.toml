@@ -17,7 +17,7 @@ lxml = "^5.2.2"
 
 
 [tool.poetry.group.dev.dependencies]
-pytest = "^8.2.1"
+pytest = ">=8.2.1,<10.0.0"
 black = "^24.4.2"
 
 [build-system]
